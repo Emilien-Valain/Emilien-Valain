@@ -1,4 +1,4 @@
-# Frise d'activité : le serpent parcourt les contributions, aux couleurs du bocage (prés verts, route orange).
+# Frise d'activité : le serpent parcourt les contributions, aux couleurs du site (sauge, route orange).
 name: Serpent des contributions
 
 on:
@@ -19,7 +19,7 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/bocage-snake.svg?color_snake=#e2702a&color_dots=#e3ebcc,#c6d9a0,#a9c47a,#5f8a45,#2f5a2c
+            dist/bocage-snake.svg?color_snake=#d9692e&color_dots=#eceee5,#dde3cf,#b8c4a5,#7d8f6e,#2f4a2e
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
