@@ -50,7 +50,7 @@
 
 ## Projets perso
 
-| | |
+| Projet | En une phrase |
 |---|---|
 | **[MarchyBar](https://github.com/Emilien-Valain/MarchyBar)** | La Touch Bar des Mac Intel, sous Linux |
 | **[T2 Fan Control](https://github.com/Emilien-Valain/omarchy-t2-fan-control)** | Piloter les ventilateurs des Mac T2 depuis la barre Omarchy |
